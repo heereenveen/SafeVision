@@ -2,7 +2,7 @@
 name = "hybrid-privacy-router"
 version = "0.1.0"
 description = "Local LLM privacy routing gateway with deterministic/entropy detection and fail-closed controls"
-readme = "docs/TECH_SPEC.md"
+readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
     "aiosqlite>=0.20.0",
